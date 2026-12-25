@@ -24,5 +24,14 @@
   <body class="bg-[#06182a] text-[#09233d] antialiased selection:bg-[#d7b66d]/30 selection:text-[#09233d]">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch((err) => {
+        console.error("SW registration failed:", err);
+      });
+    });
+  }
+</script>
   </body>
 </html>
