@@ -1,0 +1,142 @@
+{
+  "version": "1.0.0",
+  "project": "Kanisty",
+  "protected_files": [
+    {
+      "id": "alhan-bahazzat-full",
+      "title_ar": "ألحان بالهزات (كامل)",
+      "filename": "ألحان_بالهزات Full.pdf",
+      "path": "/assets/pdf/ألحان_بالهزات Full.pdf",
+      "verbatim_only": true,
+      "cache_offline": true
+    }
+  ],
+  "liturgy_pdfs": [
+    {
+      "id": "agpeya-swaei",
+      "title_ar": "الأجبية - صلوات السواعي",
+      "filename": "الأجبية صلوات السواعي.pdf",
+      "category": "prayers",
+      "path": "/assets/pdf/الأجبية صلوات السواعي.pdf"
+    },
+    {
+      "id": "agpeya-any-swaei",
+      "title_ar": "الأجبية - أي صلوات السواعي",
+      "filename": "الأجبية أي صلوات السواعي.pdf",
+      "category": "prayers",
+      "path": "/assets/pdf/الأجبية أي صلوات السواعي.pdf"
+    },
+    {
+      "id": "euchologion-languages",
+      "title_ar": "الخولاجي المقدس - لغات",
+      "filename": "الخولاجي المقدس - لغات.pdf",
+      "category": "liturgies",
+      "path": "/assets/pdf/الخولاجي المقدس - لغات.pdf"
+    },
+    {
+      "id": "katameros-annual-days",
+      "title_ar": "القطمارس السنوي الدوار - الأيام",
+      "filename": "القطمارس_السنوي_الدوار_الأيام_دير_الشهيد_العظيم_مار_مينا_العجايب.pdf",
+      "category": "katameros",
+      "path": "/assets/pdf/القطمارس_السنوي_الدوار_الأيام_دير_الشهيد_العظيم_مار_مينا_العجايب.pdf"
+    },
+    {
+      "id": "katameros-annual-sundays",
+      "title_ar": "القطمارس السنوي - الآحاد",
+      "filename": "القطمارس_السنوي_الاحاد_دير_مارمينا_مريوط_2013م.pdf",
+      "category": "katameros",
+      "path": "/assets/pdf/القطمارس_السنوي_الاحاد_دير_مارمينا_مريوط_2013م.pdf"
+    },
+    {
+      "id": "katameros-great-lent",
+      "title_ar": "قطمارس الصوم الكبير",
+      "filename": "قطمارس الصوم الكبير مارمينا 2021.pdf",
+      "category": "katameros",
+      "path": "/assets/pdf/قطمارس الصوم الكبير مارمينا 2021.pdf"
+    },
+    {
+      "id": "katameros-pentecostarion",
+      "title_ar": "قطمارس الخمسين يوم المقدسة",
+      "filename": "قطمارس_الخمسين_يوم_المقدسة_عربي_بني_سويف_الذي_يقرأ_من_يوم_عيد_ال.pdf",
+      "category": "katameros",
+      "path": "/assets/pdf/قطمارس_الخمسين_يوم_المقدسة_عربي_بني_سويف_الذي_يقرأ_من_يوم_عيد_ال.pdf"
+    },
+    {
+      "id": "pascha-rite",
+      "title_ar": "التمام في طقس أسبوع الآلام",
+      "filename": "التمام في طقس اسبوع الالام.pdf",
+      "category": "pascha",
+      "path": "/assets/pdf/التمام في طقس اسبوع الالام.pdf"
+    },
+    {
+      "id": "synaxarium-2012",
+      "title_ar": "السنكسار المنقح (جزأين)",
+      "filename": "السنكسار_منقح_جزءين_اصدار_دير_العذراء_السريان_2012.pdf",
+      "category": "synaxarium",
+      "path": "/assets/pdf/السنكسار_منقح_جزءين_اصدار_دير_العذراء_السريان_2012.pdf"
+    },
+    {
+      "id": "difnar",
+      "title_ar": "الدفنار",
+      "filename": "الدفنار.pdf",
+      "category": "hymns_rites",
+      "path": "/assets/pdf/الدفنار.pdf"
+    },
+    {
+      "id": "praise-rite",
+      "title_ar": "المفيد في طقس التمجيد",
+      "filename": "المفيد_في_طقس_التمجيد_الشماس_البير.pdf",
+      "category": "hymns_rites",
+      "path": "/assets/pdf/المفيد_في_طقس_التمجيد_الشماس_البير.pdf"
+    },
+    {
+      "id": "deacon-service-foundation",
+      "title_ar": "الأساس في خدمة الشماس",
+      "filename": "الاساس_في_خدمة_الشماس.pdf",
+      "category": "rites",
+      "path": "/assets/pdf/الاساس_في_خدمة_الشماس.pdf"
+    },
+    {
+      "id": "baptism-rite",
+      "title_ar": "طقس المعمودية المقدسة",
+      "filename": "طقس المعمودية المقدسة مطرانية الجيزة.pdf",
+      "category": "sacraments",
+      "path": "/assets/pdf/طقس المعمودية المقدسة مطرانية الجيزة.pdf"
+    },
+    {
+      "id": "betrothal-crowning",
+      "title_ar": "طقس الخطبة والإكليل",
+      "filename": "طقس الخطبة و الاكليل.pdf",
+      "category": "sacraments",
+      "path": "/assets/pdf/طقس الخطبة و الاكليل.pdf"
+    },
+    {
+      "id": "monastic-ordination",
+      "title_ar": "طقس سيامة الرهبان",
+      "filename": "طقس سيامة الرهبان دير الشهيد العظيم مار مينا العجايبي بمريوط.pdf",
+      "category": "ordinations",
+      "path": "/assets/pdf/طقس سيامة الرهبان دير الشهيد العظيم مار مينا العجايبي بمريوط.pdf"
+    },
+    {
+      "id": "funeral-monks-priests",
+      "title_ar": "طقس الصلاة على الراقدين من الرهبان والكهنة",
+      "filename": "طقس الصلاة على الراقدين من الرهبان و الكهنة.pdf",
+      "category": "funerals",
+      "path": "/assets/pdf/طقس الصلاة على الراقدين من الرهبان و الكهنة.pdf"
+    },
+    {
+      "id": "funeral-general",
+      "title_ar": "كتاب التجنيز - طقس الصلاة على الراقدين",
+      "filename": "كتاب التجنيز طقس الصلاة على الراقدين مطرانية الأقباط الأرثوذكس بالجيزة.pdf",
+      "category": "funerals",
+      "path": "/assets/pdf/كتاب التجنيز طقس الصلاة على الراقدين مطرانية الأقباط الأرثوذكس بالجيزة.pdf"
+    },
+    {
+      "id": "apostolic-constitutions",
+      "title_ar": "الدسقولية أو تعاليم الرسل",
+      "filename": "الدسقولية أو تعاليم الرسل - تعريب القمص مرقس داود.pdf",
+      "category": "canons",
+      "path": "/assets/pdf/الدسقولية أو تعاليم الرسل - تعريب القمص مرقس داود.pdf"
+    }
+  ]
+}
