@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "books": [
+    {
+      "id": "47-Matthew",
+      "order": 47,
+      "title_ar": "إنجيل متى",
+      "category": "new_testament",
+      "is_deuterocanonical": false,
+      "file": "/data/bible/47-Matthew.json"
+    },
+    {
+      "id": "50-John",
+      "order": 50,
+      "title_ar": "إنجيل يوحنا",
+      "category": "new_testament",
+      "is_deuterocanonical": false,
+      "file": "/data/bible/50-John.json"
+    }
+  ]
+}
